@@ -80,7 +80,7 @@
   "pokemonspotlighthour2026-11-19": "None|None",
   "eternamax-eternatus-max-battles-2026": "None|None",
   "go-wild-area-gigantamax-machamp-power-up-timed-research": "None|None",
-  "clefable-super-mega-raid-day-2026": "2026-11-28T14:00:00.000|2026-11-28T17:00:00.000",
+  "clefable-super-mega-raid-day-2026": "None|None",
   "zacian-crowned-sword-zamazenta-crowned-shield-in-5-star-raid-battles-november-2026": "None|None",
   "max-battle-day-december-2026": "2026-12-05T14:00:00.000|2026-12-05T17:00:00.000",
   "december-communityday2026": "2026-12-12T14:00:00.000|2026-12-13T17:00:00.000",
@@ -3163,8 +3163,6 @@
   }
  },
  "feed": [
-  "https://pokemongo-raku.com/post165169",
-  "https://pokemongo-raku.com/post165163",
   "https://pokemongo-raku.com/post121143",
   "https://pokemonhubs.com/pokemongo/55001/",
   "https://pokemongo-raku.com/post42983",
@@ -3562,7 +3560,9 @@
   "https://pokemongo-raku.com/post156645",
   "https://pokemongo-raku.com/post66069",
   "https://pokemongo-raku.com/post86840",
-  "https://pokemongo-raku.com/post80869"
+  "https://pokemongo-raku.com/post80869",
+  "https://pokemongo-raku.com/post5865",
+  "https://pokemongo-raku.com/post167148"
  ],
  "initialized": true,
  "zh": {
