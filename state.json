@@ -1634,12 +1634,11 @@
    "title": "《Pokémon GO》遊戲與功能更新"
   },
   "https://pokemongo.com/zh_Hant/news/halloween-part-2-2026": {
-   "hash": "baed7400236327c149561d52ae5e242476955a39e72d7458d5dcf917ac882b35",
+   "hash": "5959e6f634e8d8c9692f47634731d1c00e504dce70400f609250658fe3bf55e2",
    "lines": [
     "「超級勾魂眼」增強、異色「墓仔狗」在《Pokémon GO》首度登場，盡在「萬聖節2026 Part 2」！",
     "萬聖節2026 Part 2",
     "台灣時間2026年11月1日10:00～2026年11月5日20:00",
-    "Featured Pokémon",
     "運氣好的話，訓練家將有機會遇見在《Pokémon GO》首度登場的異色「墓仔狗」！在地圖上與「墓仔狗」巧遇，或完成GO Pass課題與田野調查課題，就可以遇見牠喔！",
     "Wild Encounters",
     "訓練家將有機會在地圖上遇見「燭光靈」* 、「換上萬聖節服飾的木木梟」* 與「墓仔狗」* 等活動主題的寶可夢，甚至還有機會遇見「換上萬聖節服飾的耿鬼」* 喔！",
@@ -3160,8 +3159,6 @@
   }
  },
  "feed": [
-  "https://pokemongo-raku.com/post121143",
-  "https://pokemonhubs.com/pokemongo/55001/",
   "https://pokemongo-raku.com/post42983",
   "https://pokemongo-raku.com/post42980",
   "https://pokemongo-raku.com/post31633",
@@ -3559,7 +3556,9 @@
   "https://pokemongo-raku.com/post86840",
   "https://pokemongo-raku.com/post80869",
   "https://pokemongo-raku.com/post5865",
-  "https://pokemongo-raku.com/post167148"
+  "https://pokemongo-raku.com/post167148",
+  "https://pokemonhubs.com/pokemongo/57147/",
+  "https://pokemongo-raku.com/post166199"
  ],
  "initialized": true,
  "zh": {
