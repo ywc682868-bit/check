@@ -47,9 +47,9 @@
   "super-mega-raid-day-november-2026": "2026-11-28T14:00:00.000|2026-11-28T17:00:00.000",
   "minior-showers-geminids-2026": "2026-12-11T17:00:00.000|2026-12-16T23:59:00.000",
   "pokemon-x-adidas-2026": "2026-09-25T10:00:00.000|2027-01-15T20:00:00.000",
-  "pokemon-go-tour-alola-kaohsiung-2027": "2027-02-18T16:00:00.000Z|2027-02-21T15:59:59.000Z",
-  "pokemon-go-tour-alola-los-angeles-2027": "2027-02-19T08:00:00.000Z|2027-02-22T07:59:59.000Z",
-  "pokemon-go-tour-alola-global-2027": "2027-02-27T00:00:00.000|2027-02-28T23:59:59.000",
+  "pokemon-go-tour-alola-kaohsiung-2027": "2027-02-19T01:00:00.000Z|2027-02-21T09:00:00.000Z",
+  "pokemon-go-tour-alola-los-angeles-2027": "2027-02-19T17:00:00.000Z|2027-02-22T01:00:00.000Z",
+  "pokemon-go-tour-alola-global-2027": "2027-02-27T10:00:00.000|2027-02-28T18:00:00.000",
   "minior-showers-eta-aquariids-2027": "2027-05-03T17:00:00.000|2027-05-08T23:59:00.000",
   "minior-showers-southern-delta-aquariids-2027": "2027-07-28T17:00:00.000|2027-08-02T23:59:00.000",
   "minior-showers-perseids-2027": "2027-08-10T17:00:00.000|2027-08-15T23:59:00.000",
@@ -73,9 +73,9 @@
   "pokemonspotlighthour2026-11-26": "2026-11-26T18:00:00.000|2026-11-26T19:00:00.000",
   "twilight-wishes-2026": "None|None",
   "max-mondays-2026-11-30": "None|None",
-  "shadow-tornadus-incarnate-forme-in-shadow-raids-november-16-2026": "2026-11-16T06:00:00.000|2026-12-01T22:00:00.000",
-  "deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026": "2026-11-25T06:00:00.000|2026-12-01T22:00:00.000",
-  "mega-metagross-in-mega-raids-november-2026": "2026-11-25T06:00:00.000|2026-12-01T22:00:00.000",
+  "shadow-tornadus-incarnate-forme-in-shadow-raids-november-16-2026": "None|None",
+  "deoxys-normal-defense-attack-speed-formes-in-5-star-raid-battles-november-2026": "None|None",
+  "mega-metagross-in-mega-raids-november-2026": "None|None",
   "go-pass-november-2026": "None|None",
   "pokemonspotlighthour2026-11-19": "None|None",
   "eternamax-eternatus-max-battles-2026": "None|None",
@@ -94,7 +94,7 @@
   "february-communityday2027": "2027-02-06T14:00:00.000|2027-02-06T17:00:00.000",
   "raid-day-february-2027": "2027-02-13T14:00:00.000|2027-02-13T17:00:00.000",
   "duolingo-timed-research-2026": "2026-11-17T10:00:00.000|2026-12-31T23:59:00.000",
-  "raidhour20261202": "2026-12-02T18:00:00.000|2026-12-02T19:00:00.000",
+  "raidhour20261202": "None|None",
   "pokemonspotlighthour2026-12-03": "2026-12-03T18:00:00.000|2026-12-03T19:00:00.000",
   "tropical-paradise-2026": "2026-12-01T10:00:00.000|2026-12-07T20:00:00.000",
   "max-mondays-2026-12-07": "2026-12-07T06:00:00.000|2026-12-07T21:00:00.000",
@@ -131,7 +131,9 @@
   "gigantamax-inteleon-max-battle-day-2026": "2026-12-05T14:00:00.000|2026-12-05T17:00:00.000",
   "pokemon-champions-celebration-event-2026": "2026-12-08T10:00:00.000|2026-12-14T20:00:00.000",
   "pokemon-champions-celebration-5-star-raid-battles-december-2026": "2026-12-09T06:00:00.000|2026-12-15T22:00:00.000",
-  "clone-special-raid-day-2026": "2026-12-19T00:00:00.000|2026-12-19T23:59:00.000"
+  "clone-special-raid-day-2026": "2026-12-19T00:00:00.000|2026-12-19T23:59:00.000",
+  "ultra-night-pokemon-go-tour-alola-kaohsiung-2027": "2027-02-19T09:00:00.000Z|2027-02-21T11:00:00.000Z",
+  "ultra-night-pokemon-go-tour-alola-los-angeles-2027": "2027-02-20T02:00:00.000Z|2027-02-22T04:00:00.000Z"
  },
  "articles": {
   "https://pokemongo.com/zh_Hant/news/dynamax-uxie-mesprit-azelf-max-battle-day-2026": {
@@ -3351,17 +3353,6 @@
   }
  },
  "feed": [
-  "https://pokemongo-raku.com/post98056",
-  "https://pokemonhubs.com/pokemongo/55071/",
-  "https://pokemongo-raku.com/post165415",
-  "https://pokemongo-raku.com/post165409",
-  "https://pokemongo-raku.com/post165404",
-  "https://pokemongo-raku.com/post118775",
-  "https://pokemongo-raku.com/post157256",
-  "https://pokemongo-raku.com/post80175",
-  "https://pokemongo-raku.com/post78279",
-  "https://pokemongo-raku.com/post129799",
-  "https://pokemongo-raku.com/post82109",
   "https://pokemongo-raku.com/post82099",
   "https://pokemonhubs.com/pokemongo/55586/",
   "https://pokemonhubs.com/pokemon-manhole-map/",
@@ -3750,7 +3741,18 @@
   "https://pokemongo-raku.com/post167409",
   "https://pokemonhubs.com/pokemongo/57324/",
   "https://pokemonhubs.com/pokemongo/57323/",
-  "https://pokemongo-raku.com/post167449"
+  "https://pokemongo-raku.com/post167449",
+  "https://pokemonhubs.com/pokemongo/57357/",
+  "https://pokemonhubs.com/pokemongo/57353/",
+  "https://pokemonhubs.com/pokemongo/57341/",
+  "https://pokemonhubs.com/pokemongo/57349/",
+  "https://pokemongo-raku.com/post155031",
+  "https://pokemongo-raku.com/post22200",
+  "https://pokemongo-raku.com/post21359",
+  "https://pokemongo-raku.com/post20230",
+  "https://pokemongo-raku.com/post62010",
+  "https://pokemongo-raku.com/post18471",
+  "https://pokemongo-raku.com/post167478"
  ],
  "initialized": true,
  "zh": {
@@ -3881,6 +3883,8 @@
   "New Year's 2027": "2027 年新年",
   "Gigantamax Inteleon Max Battle Day": "超極巨化千面避役 · 極巨對戰日",
   "Pokémon Champions Celebration 5-star Raid Battles": "神奇寶貝冠軍慶典五星級突襲戰",
-  "Clone Special Raid Day": "複製寶可夢將於「複製特別團體戰日」逆襲登場！"
+  "Clone Special Raid Day": "複製寶可夢將於「複製特別團體戰日」逆襲登場！",
+  "Ultra Night at Pokémon GO Tour: Alola - Kaohsiung 2027": "Pokémon GO 超夜之旅：阿羅拉 - 高雄 2027",
+  "Ultra Night at Pokémon GO Tour: Alola - Los Angeles 2027": "Pokémon GO 巡迴賽超級之夜：阿羅拉 - 洛杉磯 2027"
  }
 }
