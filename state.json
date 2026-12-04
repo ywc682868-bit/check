@@ -133,7 +133,8 @@
   "pokemon-champions-celebration-5-star-raid-battles-december-2026": "2026-12-09T06:00:00.000|2026-12-15T22:00:00.000",
   "clone-special-raid-day-2026": "2026-12-19T00:00:00.000|2026-12-19T23:59:00.000",
   "ultra-night-pokemon-go-tour-alola-kaohsiung-2027": "2027-02-19T09:00:00.000Z|2027-02-21T11:00:00.000Z",
-  "ultra-night-pokemon-go-tour-alola-los-angeles-2027": "2027-02-20T02:00:00.000Z|2027-02-22T04:00:00.000Z"
+  "ultra-night-pokemon-go-tour-alola-los-angeles-2027": "2027-02-20T02:00:00.000Z|2027-02-22T04:00:00.000Z",
+  "chingling-hatch-day-2026": "2026-12-26T11:00:00.000|2026-12-26T17:00:00.000"
  },
  "articles": {
   "https://pokemongo.com/zh_Hant/news/dynamax-uxie-mesprit-azelf-max-battle-day-2026": {
@@ -3353,10 +3354,6 @@
   }
  },
  "feed": [
-  "https://pokemonhubs.com/pokemongo/55598/",
-  "https://pokemongo-raku.com/post16112",
-  "https://pokemongo-raku.com/post165393",
-  "https://pokemongo-raku.com/post121223",
   "https://pokemonhubs.com/news/pokemon-unite-shutdown-2027/",
   "https://pokemonhubs.com/pokemongo/55602/",
   "https://pokemongo-raku.com/post29191",
@@ -3752,7 +3749,11 @@
   "https://pokemonhubs.com/pokemongo/57372/",
   "https://pokemongo-raku.com/post84213",
   "https://pokemongo-raku.com/post166274",
-  "https://pokemongo-raku.com/post84209"
+  "https://pokemongo-raku.com/post84209",
+  "https://pokemongo-raku.com/post119180",
+  "https://pokemongo-raku.com/post158358",
+  "https://pokemongo-raku.com/post167553",
+  "https://pokemongo-raku.com/post157682"
  ],
  "initialized": true,
  "zh": {
@@ -3885,6 +3886,7 @@
   "Pokémon Champions Celebration 5-star Raid Battles": "神奇寶貝冠軍慶典五星級突襲戰",
   "Clone Special Raid Day": "複製寶可夢將於「複製特別團體戰日」逆襲登場！",
   "Ultra Night at Pokémon GO Tour: Alola - Kaohsiung 2027": "Pokémon GO 超夜之旅：阿羅拉 - 高雄 2027",
-  "Ultra Night at Pokémon GO Tour: Alola - Los Angeles 2027": "Pokémon GO 巡迴賽超級之夜：阿羅拉 - 洛杉磯 2027"
+  "Ultra Night at Pokémon GO Tour: Alola - Los Angeles 2027": "Pokémon GO 巡迴賽超級之夜：阿羅拉 - 洛杉磯 2027",
+  "Chingling Hatch Day": "鈴鐺響 · 孵化日"
  }
 }
