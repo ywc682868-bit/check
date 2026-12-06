@@ -3354,10 +3354,6 @@
   }
  },
  "feed": [
-  "https://pokemongo-raku.com/post31",
-  "https://pokemongo-raku.com/post165220",
-  "https://pokemongo-raku.com/post165424",
-  "https://pokemonhubs.com/news/pokexciting-bangkok-2027/",
   "https://pokemonhubs.com/pokemongo/55653/",
   "https://pokemonhubs.com/ptcg/pokemon-card-resealed-packs/",
   "https://pokemonhubs.com/ptcg-pocket/first-partners-special-pack-rgb-mew/",
@@ -3753,7 +3749,11 @@
   "https://pokemongo-raku.com/post167543",
   "https://pokemongo-raku.com/post167541",
   "https://pokemongo-raku.com/post97287",
-  "https://pokemongo-raku.com/post167132"
+  "https://pokemongo-raku.com/post167132",
+  "https://pokemonhubs.com/pokemongo/57434/",
+  "https://pokemonhubs.com/ptcg/wave-seeker-taiwan-7-eleven-promo/",
+  "https://pokemonhubs.com/news/pokemon-horizons-froslass-yumeko/",
+  "https://pokemongo-raku.com/post167600"
  ],
  "initialized": true,
  "zh": {
