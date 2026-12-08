@@ -3388,7 +3388,6 @@
   }
  },
  "feed": [
-  "https://pokemonhubs.com/news/pokemon-center-hong-kong-pop-up-store-2026/",
   "https://pokemongo-raku.com/post25388",
   "https://pokemongo-raku.com/post165526",
   "https://pokemongo-raku.com/post165069",
@@ -3787,7 +3786,8 @@
   "https://pokemongo-raku.com/post167674",
   "https://pokemongo-raku.com/post167663",
   "https://pokemongo-raku.com/post167668",
-  "https://pokemongo-raku.com/post94046"
+  "https://pokemongo-raku.com/post94046",
+  "https://pokemonhubs.com/pokemongo/57524/"
  ],
  "initialized": true,
  "zh": {
@@ -3921,6 +3921,7 @@
   "Clone Special Raid Day": "複製寶可夢將於「複製特別團體戰日」逆襲登場！",
   "Ultra Night at Pokémon GO Tour: Alola - Kaohsiung 2027": "Pokémon GO 超夜之旅：阿羅拉 - 高雄 2027",
   "Ultra Night at Pokémon GO Tour: Alola - Los Angeles 2027": "Pokémon GO 巡迴賽超級之夜：阿羅拉 - 洛杉磯 2027",
-  "Chingling Hatch Day": "鈴鐺響 · 孵化日"
+  "Chingling Hatch Day": "鈴鐺響 · 孵化日",
+  "Latias, Latios, Heatran, Cobalion, Terrakion, Virizion, Regieleki, and Regidrago Raid Hour": "拉帝亞斯、拉帝歐斯、席多藍恩、勾帕路翁、代拉基翁、畢力吉翁、雷吉艾勒奇、雷吉鐸拉戈 · 團體戰時刻"
  }
 }
