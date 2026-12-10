@@ -97,7 +97,7 @@
   "raidhour20261202": "None|None",
   "pokemonspotlighthour2026-12-03": "2026-12-03T18:00:00.000|2026-12-03T19:00:00.000",
   "tropical-paradise-2026": "2026-12-01T10:00:00.000|2026-12-07T20:00:00.000",
-  "max-mondays-2026-12-07": "2026-12-07T06:00:00.000|2026-12-07T21:00:00.000",
+  "max-mondays-2026-12-07": "None|None",
   "mega-slowbro-in-mega-raids-december-2026": "2026-12-02T06:00:00.000|2026-12-08T22:00:00.000",
   "regidrago-in-5-star-raid-battles-december-2026": "2026-12-02T06:00:00.000|2026-12-08T22:00:00.000",
   "raidhour20261209": "2026-12-09T18:00:00.000|2026-12-09T19:00:00.000",
@@ -3156,7 +3156,7 @@
    "title": "特工寶可夢「千面避役」即將在「超極巨化千面避役極巨對戰日」出動！"
   },
   "https://pokemongo.com/zh_Hant/news/clone-special-raid-day-2026": {
-   "hash": "361bc53553ddf671a22bf868da5cb355881c8a205be644fdca115de243dc45f5",
+   "hash": "2ad1bfc009e2dd41e0715700f01df0dcb2ac69167eeebe201aae9e99f8d2fbd3",
    "lines": [
     "複製寶可夢將於「複製特別團體戰日」逆襲登場！",
     "複製特別團體戰日",
@@ -3166,6 +3166,7 @@
     "異色「裝甲超夢」與異色複製寶可夢皆不會在本次活動期間登場。",
     "「裝甲超夢」與複製寶可夢的起源",
     "「裝甲超夢」與「複製妙蛙花」、「複製噴火龍」、「複製水箭龜」、「複製皮卡丘」等複製寶可夢曾於2019年的劇場版《寶可夢：超夢的逆襲：進化》登場，並且即將在本次活動於《Pokémon GO》再度登場！",
+    "*請注意，「複製特別團體戰日」活動期間，將暫停推出當季超級團體戰、當季傳說團體戰、當季暗影團體戰內容。",
     "在傳說團體戰中捕捉到的「裝甲超夢」將學會特殊招式「精神擊破」。",
     "活動獎勵加碼內容",
     "為了歡慶「複製特別團體戰日」，下列活動獎勵加碼內容的生效時間將會延長：",
@@ -3388,7 +3389,6 @@
   }
  },
  "feed": [
-  "https://pokemonhubs.com/ptcg-pocket/dual-fusion-deck-guide",
   "https://pokemonhubs.com/pokemongo/55888/",
   "https://pokemonhubs.com/pokemongo/55881/",
   "https://pokemonhubs.com/pokemongo/55874/",
@@ -3787,7 +3787,8 @@
   "https://pokemonhubs.com/pokopia/dazzling-decorations-dlc-start-guide/",
   "https://pokemongo-raku.com/post56377",
   "https://pokemongo-raku.com/post56292",
-  "https://pokemongo-raku.com/post56286"
+  "https://pokemongo-raku.com/post56286",
+  "https://pokemonhubs.com/pokemon-sleep/pokemon-sleep-holiday-2026-event/"
  ],
  "initialized": true,
  "zh": {
