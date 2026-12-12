@@ -101,7 +101,7 @@
   "mega-slowbro-in-mega-raids-december-2026": "2026-12-02T06:00:00.000|2026-12-08T22:00:00.000",
   "regidrago-in-5-star-raid-battles-december-2026": "2026-12-02T06:00:00.000|2026-12-08T22:00:00.000",
   "raidhour20261209": "2026-12-09T18:00:00.000|2026-12-09T19:00:00.000",
-  "pokemonspotlighthour2026-12-10": "2026-12-10T18:00:00.000|2026-12-10T19:00:00.000",
+  "pokemonspotlighthour2026-12-10": "None|None",
   "unannounced-event-december-2026": "2026-12-08T10:00:00.000|2026-12-14T20:00:00.000",
   "max-mondays-2026-12-14": "2026-12-14T06:00:00.000|2026-12-14T21:00:00.000",
   "mega-gengar-in-mega-raids-december-2026": "2026-12-09T06:00:00.000|2026-12-15T22:00:00.000",
@@ -3389,8 +3389,6 @@
   }
  },
  "feed": [
-  "https://pokemonhubs.com/pokemongo/55968/",
-  "https://pokemongo-raku.com/post165948",
   "https://pokemongo-raku.com/post117586",
   "https://pokemongo-raku.com/post165942",
   "https://pokemonhubs.com/pokemongo/53580/",
@@ -3788,7 +3786,9 @@
   "https://pokemonhubs.com/pokemongo/57889/",
   "https://pokemongo-raku.com/post132133",
   "https://pokemongo-raku.com/post97900",
-  "https://pokemongo-raku.com/post167887"
+  "https://pokemongo-raku.com/post167887",
+  "https://pokemonhubs.com/pokemongo/57813/",
+  "https://pokemongo-raku.com/post164338"
  ],
  "initialized": true,
  "zh": {
