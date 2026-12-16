@@ -3598,12 +3598,6 @@
   }
  },
  "feed": [
-  "https://pokemongo-raku.com/post4043",
-  "https://pokemongo-raku.com/post154396",
-  "https://pokemongo-raku.com/post95707",
-  "https://pokemonhubs.com/pokemongo/41683/",
-  "https://pokemongo-raku.com/post166242",
-  "https://pokemongo-raku.com/post108830",
   "https://pokemonhubs.com/pokemongo/56219/",
   "https://pokemonhubs.com/pokemongo/56214/",
   "https://pokemonhubs.com/pokemongo/50017/",
@@ -3997,7 +3991,13 @@
   "https://pokemongo-raku.com/post32006",
   "https://pokemongo-raku.com/post157256",
   "https://pokemongo-raku.com/post168060",
-  "https://pokemongo-raku.com/post168049"
+  "https://pokemongo-raku.com/post168049",
+  "https://pokemonhubs.com/pokemongo/58080/",
+  "https://pokemonhubs.com/pokemongo/58081/",
+  "https://pokemongo-raku.com/post165641",
+  "https://pokemongo-raku.com/post168094",
+  "https://pokemongo-raku.com/post168084",
+  "https://pokemongo-raku.com/post168077"
  ],
  "initialized": true,
  "zh": {
@@ -4153,6 +4153,7 @@
   "Shadow Palkia in Shadow Raids": "暗影帕路奇亞 · 暗影團體戰",
   "Mega Steelix in Mega Raids": "超級大鋼蛇 · 超級團體戰",
   "Reshiram in 5-star Raid Battles": "萊希拉姆 · 五星團體戰",
-  "Winter Marathon: Warming Up": "「冬季遠足：暖身」即將登場，一起來為新年的新冒險暖身吧！"
+  "Winter Marathon: Warming Up": "「冬季遠足：暖身」即將登場，一起來為新年的新冒險暖身吧！",
+  "Gone Fishing": "去釣魚"
  }
 }
