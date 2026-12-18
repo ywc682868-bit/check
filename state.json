@@ -107,7 +107,7 @@
   "mega-gengar-in-mega-raids-december-2026": "None|None",
   "unannounced-pokemon-in-5-star-raid-battles-december-2026": "2026-12-09T06:00:00.000|2026-12-15T22:00:00.000",
   "raidhour20261216": "None|None",
-  "pokemonspotlighthour2026-12-17": "2026-12-17T18:00:00.000|2026-12-17T19:00:00.000",
+  "pokemonspotlighthour2026-12-17": "None|None",
   "max-mondays-2026-12-21": "2026-12-21T06:00:00.000|2026-12-21T21:00:00.000",
   "ho-oh-in-5-star-raid-battles-december-2026": "2026-12-16T06:00:00.000|2026-12-22T22:00:00.000",
   "mega-skarmory-in-mega-raids-december-2026": "2026-12-16T06:00:00.000|2026-12-22T22:00:00.000",
@@ -3687,9 +3687,6 @@
   }
  },
  "feed": [
-  "https://pokemongo-raku.com/post20096",
-  "https://pokemongo-raku.com/post38357",
-  "https://pokemongo-raku.com/post67959",
   "https://pokemongo-raku.com/post18748",
   "https://pokemongo-raku.com/post166128",
   "https://pokemonhubs.com/pokemongo/10805/",
@@ -4086,7 +4083,10 @@
   "https://pokemongo-raku.com/post76194",
   "https://pokemongo-raku.com/post168212",
   "https://pokemonhubs.com/pokemongo/58224/",
-  "https://pokemonhubs.com/pokemongo/58220/"
+  "https://pokemonhubs.com/pokemongo/58220/",
+  "https://pokemonhubs.com/pokemongo/7285/",
+  "https://pokemongo-raku.com/post168179",
+  "https://pokemongo-raku.com/post6616"
  ],
  "initialized": true,
  "zh": {
