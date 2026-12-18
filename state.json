@@ -93,7 +93,7 @@
   "super-mega-raid-day-january-30-2027": "2027-01-30T14:00:00.000|2027-01-30T17:00:00.000",
   "february-communityday2027": "2027-02-06T14:00:00.000|2027-02-06T17:00:00.000",
   "raid-day-february-2027": "2027-02-13T14:00:00.000|2027-02-13T17:00:00.000",
-  "duolingo-timed-research-2026": "2026-11-17T10:00:00.000|2026-12-31T23:59:00.000",
+  "duolingo-timed-research-2026": "2026-11-17T01:00:00.000Z|2026-12-31T23:59:00.000",
   "raidhour20261202": "None|None",
   "pokemonspotlighthour2026-12-03": "2026-12-03T18:00:00.000|2026-12-03T19:00:00.000",
   "tropical-paradise-2026": "2026-12-01T10:00:00.000|2026-12-07T20:00:00.000",
@@ -158,7 +158,8 @@
   "reshiram-in-5-star-raid-battles-january-2027": "2027-01-27T06:00:00.000|2027-02-02T22:00:00.000",
   "holiday-gift-timed-research": "2026-12-25T00:00:00.000|2026-12-28T20:00:00.000",
   "earn-xp-every-day": "2026-12-15T10:00:00.000|2027-01-03T10:00:00.000",
-  "froslass-super-mega-raid-day-2027": "2027-01-09T14:00:00.000|2027-01-09T17:00:00.000"
+  "froslass-super-mega-raid-day-2027": "2027-01-09T14:00:00.000|2027-01-09T17:00:00.000",
+  "gigantamax-inteleon-max-battle-day-makeup": "2027-01-17T14:00:00.000|2027-01-17T17:00:00.000"
  },
  "articles": {
   "https://pokemongo.com/zh_Hant/news/dynamax-uxie-mesprit-azelf-max-battle-day-2026": {
@@ -3686,8 +3687,6 @@
   }
  },
  "feed": [
-  "https://pokemongo-raku.com/post59369",
-  "https://pokemongo-raku.com/post59156",
   "https://pokemongo-raku.com/post20096",
   "https://pokemongo-raku.com/post38357",
   "https://pokemongo-raku.com/post67959",
@@ -4085,7 +4084,9 @@
   "https://pokemongo-raku.com/post168219",
   "https://pokemongo-raku.com/post168221",
   "https://pokemongo-raku.com/post76194",
-  "https://pokemongo-raku.com/post168212"
+  "https://pokemongo-raku.com/post168212",
+  "https://pokemonhubs.com/pokemongo/58224/",
+  "https://pokemonhubs.com/pokemongo/58220/"
  ],
  "initialized": true,
  "zh": {
@@ -4246,6 +4247,7 @@
   "Holiday Gift Timed Research": "節日禮物定時研究",
   "Earn XP Every Day": "每天賺取 XP",
   "Charcadet Community Day": "炭小侍 · 社群日",
-  "Froslass Super Mega Raid Day": "雪妖女極致超級 · 團體戰日"
+  "Froslass Super Mega Raid Day": "雪妖女極致超級 · 團體戰日",
+  "[Makeup] Gigantamax Inteleon Max Battle Day": "特工寶可夢「千面避役」即將在「超極巨化千面避役極巨對戰日」出動！"
  }
 }
