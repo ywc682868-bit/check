@@ -3812,10 +3812,6 @@
   }
  },
  "feed": [
-  "https://pokemongo-raku.com/post93840",
-  "https://pokemongo-raku.com/post93379",
-  "https://pokemongo-raku.com/post166323",
-  "https://pokemongo-raku.com/post130858",
   "https://pokemonhubs.com/pokemongo/56438/",
   "https://pokemonhubs.com/pokemongo/56472/",
   "https://pokemonhubs.com/pokemongo/56460/",
@@ -4211,7 +4207,11 @@
   "https://pokemongo-raku.com/post78279",
   "https://pokemongo-raku.com/post81454",
   "https://pokemongo-raku.com/post134736",
-  "https://pokemongo-raku.com/post103716"
+  "https://pokemongo-raku.com/post103716",
+  "https://pokemonhubs.com/pokemongo/58326/",
+  "https://pokemonhubs.com/ptcg-pocket/legend-of-the-silver-ocean-emblem-event/",
+  "https://pokemongo-raku.com/post80160",
+  "https://pokemongo-raku.com/post78332"
  ],
  "initialized": true,
  "zh": {
