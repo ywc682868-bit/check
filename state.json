@@ -160,7 +160,8 @@
   "earn-xp-every-day": "2026-12-15T10:00:00.000|2027-01-03T10:00:00.000",
   "froslass-super-mega-raid-day-2027": "2027-01-09T14:00:00.000|2027-01-09T17:00:00.000",
   "gigantamax-inteleon-max-battle-day-makeup": "2027-01-17T14:00:00.000|2027-01-17T17:00:00.000",
-  "go-pass-january-2027": "2027-01-05T10:00:00.000|2027-02-02T10:00:00.000"
+  "go-pass-january-2027": "2027-01-05T10:00:00.000|2027-02-02T10:00:00.000",
+  "gigantamax-toxtricity-max-battle-day-2027": "2027-01-23T14:00:00.000|2027-01-23T17:00:00.000"
  },
  "articles": {
   "https://pokemongo.com/zh_Hant/news/dynamax-uxie-mesprit-azelf-max-battle-day-2026": {
@@ -3812,11 +3813,6 @@
   }
  },
  "feed": [
-  "https://pokemongo-raku.com/post7890",
-  "https://pokemongo-raku.com/post24313",
-  "https://pokemongo-raku.com/post3817",
-  "https://pokemongo-raku.com/post6303",
-  "https://pokemonhubs.com/ptcg/ex-star-may-2027-release-date/",
   "https://pokemonhubs.com/ptcg-pocket/promo-pack-c-series-vol-1-mega-mewtwo-y-ex/",
   "https://pokemonhubs.com/pokemongo/56515/",
   "https://pokemonhubs.com/pokemongo/56522/",
@@ -4211,7 +4207,12 @@
   "https://pokemongo-raku.com/post72705",
   "https://pokemonhubs.com/news/pokemon-center-taipei-25-december-2026-new-products/",
   "https://pokemongo-raku.com/post134852",
-  "https://pokemongo-raku.com/post68141"
+  "https://pokemongo-raku.com/post68141",
+  "https://pokemonhubs.com/news/taipei-pokemon-christmas-2026-tour/",
+  "https://pokemongo-raku.com/post8496",
+  "https://pokemongo-raku.com/post129168",
+  "https://pokemongo-raku.com/post168315",
+  "https://pokemongo-raku.com/post3867"
  ],
  "initialized": true,
  "zh": {
@@ -4374,6 +4375,7 @@
   "Charcadet Community Day": "炭小侍 · 社群日",
   "Froslass Super Mega Raid Day": "雪妖女極致超級 · 團體戰日",
   "[Makeup] Gigantamax Inteleon Max Battle Day": "特工寶可夢「千面避役」即將在「超極巨化千面避役極巨對戰日」出動！",
-  "GO Pass: January": "GO Pass：1月"
+  "GO Pass: January": "GO Pass：1月",
+  "Gigantamax Toxtricity Max Battle Day": "超極巨化顫弦蠑螈 · 極巨對戰日"
  }
 }
