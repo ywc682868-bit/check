@@ -124,7 +124,7 @@
   "shadow-dialga-in-shadow-raids-december-2026": "2026-12-02T06:00:00.000|2027-01-05T22:00:00.000",
   "mega-falinks-in-mega-raids-december-2026": "2026-12-30T06:00:00.000|2027-01-05T22:00:00.000",
   "tornadus-thundurus-landorus-therian-formes-in-5-star-raid-battles-december-2026": "2026-12-30T06:00:00.000|2027-01-05T22:00:00.000",
-  "choose-your-path-daydream-destinations-2026-12-15": "2026-12-15T10:00:00.000|2026-12-21T20:00:00.000",
+  "choose-your-path-daydream-destinations-2026-12-15": "None|None",
   "choose-your-path-daydream-destinations-2027-01-12": "2027-01-12T10:00:00.000|2027-01-18T20:00:00.000",
   "choose-your-path-daydream-destinations-2027-01-26": "2027-01-26T10:00:00.000|2027-02-01T20:00:00.000",
   "choose-your-path-daydream-destinations-2027-02-16": "2027-02-16T10:00:00.000|2027-02-21T20:00:00.000",
@@ -3813,8 +3813,6 @@
   }
  },
  "feed": [
-  "https://pokemonhubs.com/ptcg-pocket/promo-pack-c-series-vol-1-mega-mewtwo-y-ex/",
-  "https://pokemonhubs.com/pokemongo/56515/",
   "https://pokemonhubs.com/pokemongo/56522/",
   "https://pokemonhubs.com/pokemongo/56502/",
   "https://pokemongo-raku.com/post166703",
@@ -4212,7 +4210,9 @@
   "https://pokemongo-raku.com/post8496",
   "https://pokemongo-raku.com/post129168",
   "https://pokemongo-raku.com/post168315",
-  "https://pokemongo-raku.com/post3867"
+  "https://pokemongo-raku.com/post3867",
+  "https://pokemongo-raku.com/post4770",
+  "https://pokemongo-raku.com/post168495"
  ],
  "initialized": true,
  "zh": {
