@@ -109,8 +109,8 @@
   "raidhour20261216": "None|None",
   "pokemonspotlighthour2026-12-17": "None|None",
   "max-mondays-2026-12-21": "None|None",
-  "ho-oh-in-5-star-raid-battles-december-2026": "2026-12-16T06:00:00.000|2026-12-22T22:00:00.000",
-  "mega-skarmory-in-mega-raids-december-2026": "2026-12-16T06:00:00.000|2026-12-22T22:00:00.000",
+  "ho-oh-in-5-star-raid-battles-december-2026": "None|None",
+  "mega-skarmory-in-mega-raids-december-2026": "None|None",
   "raidhour20261223": "2026-12-23T18:00:00.000|2026-12-23T19:00:00.000",
   "pokemonspotlighthour2026-12-24": "2026-12-24T18:00:00.000|2026-12-24T19:00:00.000",
   "winter-holiday-2026": "2026-12-22T10:00:00.000|2026-12-28T20:00:00.000",
@@ -3183,7 +3183,7 @@
    "title": "特工寶可夢「千面避役」即將在「超極巨化千面避役極巨對戰日」出動！"
   },
   "https://pokemongo.com/zh_Hant/news/clone-special-raid-day-2026": {
-   "hash": "2ad1bfc009e2dd41e0715700f01df0dcb2ac69167eeebe201aae9e99f8d2fbd3",
+   "hash": "c5b9bfa165432271476093da464fd72813473ee0c340a68addff1faff3c516b0",
    "lines": [
     "複製寶可夢將於「複製特別團體戰日」逆襲登場！",
     "複製特別團體戰日",
@@ -3193,7 +3193,7 @@
     "異色「裝甲超夢」與異色複製寶可夢皆不會在本次活動期間登場。",
     "「裝甲超夢」與複製寶可夢的起源",
     "「裝甲超夢」與「複製妙蛙花」、「複製噴火龍」、「複製水箭龜」、「複製皮卡丘」等複製寶可夢曾於2019年的劇場版《寶可夢：超夢的逆襲：進化》登場，並且即將在本次活動於《Pokémon GO》再度登場！",
-    "*請注意，「複製特別團體戰日」活動期間，將暫停推出當季超級團體戰、當季傳說團體戰、當季暗影團體戰內容。",
+    "*請注意：「眷戀雲（化身形態）團體戰日」活動期間，《Pokémon GO》將暫停推出當季超級團體戰、當季傳說團體戰與當季暗影團體戰。",
     "在傳說團體戰中捕捉到的「裝甲超夢」將學會特殊招式「精神擊破」。",
     "活動獎勵加碼內容",
     "為了歡慶「複製特別團體戰日」，下列活動獎勵加碼內容的生效時間將會延長：",
@@ -3477,7 +3477,7 @@
    "title": "2027年1月木守宮經典社群日"
   },
   "https://pokemongo.com/zh_Hant/news/communityday-january-2027-charcadet": {
-   "hash": "efc6e07f534597e0e81afc3d5d0cd4236d2fe20da1e4e81e1586a8212bbc5135",
+   "hash": "13464de2741051f291a07f21711d0deccf4795de145c52dc818eec5898876e30",
    "lines": [
     "2027年1月炭小侍社群日",
     "2027年1月炭小侍社群日",
@@ -3498,7 +3498,7 @@
     "別忘了：你可以購買入場券並贈送給友誼等級高於或等於「給力好朋友」的任一位朋友。*",
     "在遊戲內商店點擊「特殊調查入場券」後，再點選「做為禮物」就可以贈送入場券。*",
     "票券一經購入即無法退貨（適用法律和服務條款所定的例外情況）。請注意：此特殊調查並無包含遊戲內獎牌與故事。",
-    "* 適用特定限制。如果玩家已經購買特殊調查故事票券或已收到別人贈與的票券，就不能再將票券贈送給該玩家。",
+    "*適用特定限制。如果玩家已經購買特殊調查故事票券或已收到別人贈與的票券，就不能再將票券贈送給該玩家。",
     "活動獎勵加碼內容",
     "期間限定的進化條件：將「炭小侍」設為夥伴，並擊敗3隻超能力屬性寶可夢，就能讓「炭小侍」進化成「紅蓮鎧騎」；將「炭小侍」設為夥伴，並擊敗3隻幽靈屬性寶可夢，就能讓「炭小侍」進化成「蒼炎刃鬼」。*",
     "捕獲寶可夢時的星星沙子增加為3倍。",
@@ -3813,7 +3813,6 @@
   }
  },
  "feed": [
-  "https://pokemongo-raku.com/post166764",
   "https://pokemongo-raku.com/post166755",
   "https://pokemongo-raku.com/post7329",
   "https://pokemongo-raku.com/post166736",
@@ -4212,7 +4211,8 @@
   "https://pokemongo-raku.com/post62801",
   "https://pokemongo-raku.com/post93379",
   "https://pokemonhubs.com/news/pokemon-marys-chocolate-valentine-2027/",
-  "https://pokemongo-raku.com/post7816"
+  "https://pokemongo-raku.com/post7816",
+  "https://pokemonhubs.com/pokemongo/58419/"
  ],
  "initialized": true,
  "zh": {
