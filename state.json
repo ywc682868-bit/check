@@ -111,7 +111,7 @@
   "max-mondays-2026-12-21": "None|None",
   "ho-oh-in-5-star-raid-battles-december-2026": "None|None",
   "mega-skarmory-in-mega-raids-december-2026": "None|None",
-  "raidhour20261223": "2026-12-23T18:00:00.000|2026-12-23T19:00:00.000",
+  "raidhour20261223": "None|None",
   "pokemonspotlighthour2026-12-24": "2026-12-24T18:00:00.000|2026-12-24T19:00:00.000",
   "winter-holiday-2026": "2026-12-22T10:00:00.000|2026-12-28T20:00:00.000",
   "max-mondays-2026-12-28": "2026-12-28T06:00:00.000|2026-12-28T21:00:00.000",
@@ -3813,8 +3813,6 @@
   }
  },
  "feed": [
-  "https://pokemongo-raku.com/post161391",
-  "https://pokemongo-raku.com/post166783",
   "https://pokemongo-raku.com/post117510",
   "https://pokemongo-raku.com/post116470",
   "https://pokemongo-raku.com/post114880",
@@ -4212,7 +4210,9 @@
   "https://pokemongo-raku.com/post78551",
   "https://pokemongo-raku.com/post168550",
   "https://pokemongo-raku.com/post168526",
-  "https://pokemongo-raku.com/post20283"
+  "https://pokemongo-raku.com/post20283",
+  "https://pokemongo-raku.com/post68233",
+  "https://pokemongo-raku.com/post168589"
  ],
  "initialized": true,
  "zh": {
