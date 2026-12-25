@@ -3813,10 +3813,6 @@
   }
  },
  "feed": [
-  "https://pokemongo-raku.com/post114880",
-  "https://pokemongo-raku.com/post166770",
-  "https://pokemongo-raku.com/post133002",
-  "https://pokemonhubs.com/pokemongo/56569/",
   "https://pokemongo-raku.com/post166821",
   "https://pokemongo-raku.com/post166782",
   "https://pokemongo-raku.com/post96942",
@@ -4212,7 +4208,11 @@
   "https://pokemongo-raku.com/post68233",
   "https://pokemongo-raku.com/post168589",
   "https://pokemonhubs.com/pokemongo/58471/",
-  "https://pokemongo-raku.com/post5573"
+  "https://pokemongo-raku.com/post5573",
+  "https://pokemonhubs.com/news/pokemon-mezastar-galaxy-4-taiwan-released/",
+  "https://pokemonhubs.com/pokemongo/58488/",
+  "https://pokemonhubs.com/news/pokemon-center-osaka-renewal-2027/",
+  "https://pokemongo-raku.com/post164851"
  ],
  "initialized": true,
  "zh": {
