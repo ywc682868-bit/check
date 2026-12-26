@@ -112,7 +112,7 @@
   "ho-oh-in-5-star-raid-battles-december-2026": "None|None",
   "mega-skarmory-in-mega-raids-december-2026": "None|None",
   "raidhour20261223": "None|None",
-  "pokemonspotlighthour2026-12-24": "2026-12-24T18:00:00.000|2026-12-24T19:00:00.000",
+  "pokemonspotlighthour2026-12-24": "None|None",
   "winter-holiday-2026": "2026-12-22T10:00:00.000|2026-12-28T20:00:00.000",
   "max-mondays-2026-12-28": "2026-12-28T06:00:00.000|2026-12-28T21:00:00.000",
   "lugia-in-5-star-raid-battles-december-2026": "2026-12-23T06:00:00.000|2026-12-29T22:00:00.000",
@@ -3813,11 +3813,6 @@
   }
  },
  "feed": [
-  "https://pokemongo-raku.com/post166821",
-  "https://pokemongo-raku.com/post166782",
-  "https://pokemongo-raku.com/post96942",
-  "https://pokemonhubs.com/pokemongo/56574/",
-  "https://pokemonhubs.com/pokemon-sleep/dream-shard-week-vol-3-2026/",
   "https://pokemongo-raku.com/post166841",
   "https://pokemonhubs.com/pokemongo/56600/",
   "https://pokemonhubs.com/pokemongo/42756/",
@@ -4212,7 +4207,12 @@
   "https://pokemonhubs.com/news/pokemon-mezastar-galaxy-4-taiwan-released/",
   "https://pokemonhubs.com/pokemongo/58488/",
   "https://pokemonhubs.com/news/pokemon-center-osaka-renewal-2027/",
-  "https://pokemongo-raku.com/post164851"
+  "https://pokemongo-raku.com/post164851",
+  "https://pokemonhubs.com/pokemon-wind-and-wave/beta-gameplay-leak-preview/",
+  "https://pokemonhubs.com/pokemongo/58509/",
+  "https://pokemongo-raku.com/post159691",
+  "https://pokemongo-raku.com/post168657",
+  "https://pokemongo-raku.com/post168591"
  ],
  "initialized": true,
  "zh": {
