@@ -134,7 +134,7 @@
   "clone-special-raid-day-2026": "None|None",
   "ultra-night-pokemon-go-tour-alola-kaohsiung-2027": "2027-02-19T09:00:00.000Z|2027-02-21T11:00:00.000Z",
   "ultra-night-pokemon-go-tour-alola-los-angeles-2027": "2027-02-20T02:00:00.000Z|2027-02-22T04:00:00.000Z",
-  "chingling-hatch-day-2026": "2026-12-26T11:00:00.000|2026-12-26T17:00:00.000",
+  "chingling-hatch-day-2026": "None|None",
   "max-mondays-2027-01-04": "2027-01-04T06:00:00.000|2027-01-04T21:00:00.000",
   "raidhour20270106": "2027-01-06T18:00:00.000|2027-01-06T19:00:00.000",
   "pokemonspotlighthour2027-01-07": "2027-01-07T18:00:00.000|2027-01-07T19:00:00.000",
@@ -3813,7 +3813,6 @@
   }
  },
  "feed": [
-  "https://pokemongo-raku.com/post4273",
   "https://pokemonhubs.com/news/pokemon-fender-30th-anniversary-guitar-japan-lottery/",
   "https://pokemongo-raku.com/post165065",
   "https://pokemonhubs.com/news/pokemon-laic-twitch-drops-rewards-2027/",
@@ -4212,7 +4211,8 @@
   "https://pokemonhubs.com/news/familymart-pokemon-lucky-bag-2027/",
   "https://pokemongo-raku.com/post168678",
   "https://pokemonhubs.com/pokemongo/58539/",
-  "https://pokemonhubs.com/pokemongo/58435/"
+  "https://pokemonhubs.com/pokemongo/58435/",
+  "https://pokemongo-raku.com/post104481"
  ],
  "initialized": true,
  "zh": {
