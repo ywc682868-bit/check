@@ -3813,8 +3813,6 @@
   }
  },
  "feed": [
-  "https://pokemonhubs.com/pokemongo/42756/",
-  "https://pokemongo-raku.com/post114469",
   "https://pokemongo-raku.com/post4273",
   "https://pokemonhubs.com/news/pokemon-fender-30th-anniversary-guitar-japan-lottery/",
   "https://pokemongo-raku.com/post165065",
@@ -4212,7 +4210,9 @@
   "https://pokemongo-raku.com/post168657",
   "https://pokemongo-raku.com/post168591",
   "https://pokemonhubs.com/news/familymart-pokemon-lucky-bag-2027/",
-  "https://pokemongo-raku.com/post168678"
+  "https://pokemongo-raku.com/post168678",
+  "https://pokemonhubs.com/pokemongo/58539/",
+  "https://pokemonhubs.com/pokemongo/58435/"
  ],
  "initialized": true,
  "zh": {
