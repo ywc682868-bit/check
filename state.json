@@ -3813,9 +3813,6 @@
   }
  },
  "feed": [
-  "https://pokemongo-raku.com/post165065",
-  "https://pokemonhubs.com/news/pokemon-laic-twitch-drops-rewards-2027/",
-  "https://pokemonhubs.com/pokemongo/56637/",
   "https://pokemonhubs.com/pokemon-center-location/",
   "https://pokemonhubs.com/news/pokemon-center-jp-pika-pika-fresh-farm-2026/",
   "https://pokemongo-raku.com/post28284",
@@ -4212,7 +4209,10 @@
   "https://pokemonhubs.com/pokemongo/58539/",
   "https://pokemonhubs.com/pokemongo/58435/",
   "https://pokemongo-raku.com/post104481",
-  "https://pokemonhubs.com/pokemongo/58552/"
+  "https://pokemonhubs.com/pokemongo/58552/",
+  "https://pokemonhubs.com/news/pokemon-kids-30th-anniversary-1996-reprint",
+  "https://pokemongo-raku.com/post4273",
+  "https://pokemongo-raku.com/post168708"
  ],
  "initialized": true,
  "zh": {
