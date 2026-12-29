@@ -3813,9 +3813,6 @@
   }
  },
  "feed": [
-  "https://pokemonhubs.com/pokemon-center-location/",
-  "https://pokemonhubs.com/news/pokemon-center-jp-pika-pika-fresh-farm-2026/",
-  "https://pokemongo-raku.com/post28284",
   "https://pokemongo-raku.com/post99777",
   "https://pokemongo-raku.com/post166900",
   "https://pokemongo-raku.com/post165754",
@@ -4212,7 +4209,10 @@
   "https://pokemonhubs.com/pokemongo/58552/",
   "https://pokemonhubs.com/news/pokemon-kids-30th-anniversary-1996-reprint",
   "https://pokemongo-raku.com/post4273",
-  "https://pokemongo-raku.com/post168708"
+  "https://pokemongo-raku.com/post168708",
+  "https://pokemonhubs.com/news/pokemon-30th-anniversary-yomiuriland-hana-biyori",
+  "https://pokemonhubs.com/news/pokemon-center-taipei-papercraft-collection-2027-jan/",
+  "https://pokemongo-raku.com/post168690"
  ],
  "initialized": true,
  "zh": {
