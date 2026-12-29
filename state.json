@@ -113,8 +113,8 @@
   "mega-skarmory-in-mega-raids-december-2026": "None|None",
   "raidhour20261223": "None|None",
   "pokemonspotlighthour2026-12-24": "None|None",
-  "winter-holiday-2026": "2026-12-22T10:00:00.000|2026-12-28T20:00:00.000",
-  "max-mondays-2026-12-28": "2026-12-28T06:00:00.000|2026-12-28T21:00:00.000",
+  "winter-holiday-2026": "None|None",
+  "max-mondays-2026-12-28": "None|None",
   "lugia-in-5-star-raid-battles-december-2026": "2026-12-23T06:00:00.000|2026-12-29T22:00:00.000",
   "mega-glalie-in-mega-raids-december-2026": "2026-12-23T06:00:00.000|2026-12-29T22:00:00.000",
   "raidhour20261230": "2026-12-30T18:00:00.000|2026-12-30T19:00:00.000",
@@ -156,7 +156,7 @@
   "shadow-palkia-in-shadow-raids-january-2027": "2027-01-06T06:00:00.000|2027-02-02T22:00:00.000",
   "mega-steelix-in-mega-raids-january-2027": "2027-01-27T06:00:00.000|2027-02-02T22:00:00.000",
   "reshiram-in-5-star-raid-battles-january-2027": "2027-01-27T06:00:00.000|2027-02-02T22:00:00.000",
-  "holiday-gift-timed-research": "2026-12-25T00:00:00.000|2026-12-28T20:00:00.000",
+  "holiday-gift-timed-research": "None|None",
   "earn-xp-every-day": "2026-12-15T10:00:00.000|2027-01-03T10:00:00.000",
   "froslass-super-mega-raid-day-2027": "2027-01-09T14:00:00.000|2027-01-09T17:00:00.000",
   "gigantamax-inteleon-max-battle-day-makeup": "2027-01-17T14:00:00.000|2027-01-17T17:00:00.000",
@@ -3813,7 +3813,6 @@
   }
  },
  "feed": [
-  "https://pokemongo-raku.com/post99777",
   "https://pokemongo-raku.com/post166900",
   "https://pokemongo-raku.com/post165754",
   "https://pokemongo-raku.com/post6414",
@@ -4212,7 +4211,8 @@
   "https://pokemongo-raku.com/post168708",
   "https://pokemonhubs.com/news/pokemon-30th-anniversary-yomiuriland-hana-biyori",
   "https://pokemonhubs.com/news/pokemon-center-taipei-papercraft-collection-2027-jan/",
-  "https://pokemongo-raku.com/post168690"
+  "https://pokemongo-raku.com/post168690",
+  "https://pokemongo-raku.com/post168823"
  ],
  "initialized": true,
  "zh": {
