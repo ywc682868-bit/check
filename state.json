@@ -3813,8 +3813,6 @@
   }
  },
  "feed": [
-  "https://pokemongo-raku.com/post128976",
-  "https://pokemongo-raku.com/post113644",
   "https://pokemongo-raku.com/post128614",
   "https://pokemongo-raku.com/post36417",
   "https://pokemongo-raku.com/post71087",
@@ -4212,7 +4210,9 @@
   "https://pokemonhubs.com/pokopia/event-calendar/",
   "https://pokemongo-raku.com/post37466",
   "https://pokemongo-raku.com/post37638",
-  "https://pokemonhubs.com/news/starbucks-pokemon-china-collaboration-2026/"
+  "https://pokemonhubs.com/news/starbucks-pokemon-china-collaboration-2026/",
+  "https://pokemonhubs.com/pokemongo/58667/",
+  "https://pokemonhubs.com/ptcg-pocket/new-year-missions-2027/"
  ],
  "initialized": true,
  "zh": {
