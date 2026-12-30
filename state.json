@@ -3813,9 +3813,6 @@
   }
  },
  "feed": [
-  "https://pokemongo-raku.com/post166900",
-  "https://pokemongo-raku.com/post165754",
-  "https://pokemongo-raku.com/post6414",
   "https://pokemongo-raku.com/post162394",
   "https://pokemongo-raku.com/post128976",
   "https://pokemongo-raku.com/post113644",
@@ -4212,7 +4209,10 @@
   "https://pokemonhubs.com/news/pokemon-30th-anniversary-yomiuriland-hana-biyori",
   "https://pokemonhubs.com/news/pokemon-center-taipei-papercraft-collection-2027-jan/",
   "https://pokemongo-raku.com/post168690",
-  "https://pokemongo-raku.com/post168823"
+  "https://pokemongo-raku.com/post168823",
+  "https://pokemonhubs.com/pokopia/event-calendar/",
+  "https://pokemongo-raku.com/post37466",
+  "https://pokemongo-raku.com/post37638"
  ],
  "initialized": true,
  "zh": {
