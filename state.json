@@ -117,7 +117,7 @@
   "max-mondays-2026-12-28": "None|None",
   "lugia-in-5-star-raid-battles-december-2026": "2026-12-23T06:00:00.000|2026-12-29T22:00:00.000",
   "mega-glalie-in-mega-raids-december-2026": "2026-12-23T06:00:00.000|2026-12-29T22:00:00.000",
-  "raidhour20261230": "2026-12-30T18:00:00.000|2026-12-30T19:00:00.000",
+  "raidhour20261230": "None|None",
   "pokemonspotlighthour2026-12-31": "2026-12-31T18:00:00.000|2026-12-31T19:00:00.000",
   "new-years-2027": "2026-12-29T10:00:00.000|2027-01-04T20:00:00.000",
   "go-pass-december-2026": "2026-12-01T10:00:00.000|2027-01-05T10:00:00.000",
@@ -3813,11 +3813,6 @@
   }
  },
  "feed": [
-  "https://pokemongo-raku.com/post113806",
-  "https://pokemongo-raku.com/post164586",
-  "https://pokemongo-raku.com/post4118",
-  "https://pokemongo-raku.com/post6766",
-  "https://pokemongo-raku.com/post166846",
   "https://pokemongo-raku.com/post95304",
   "https://pokemongo-raku.com/post99304",
   "https://pokemongo-raku.com/post6003",
@@ -4212,7 +4207,12 @@
   "https://pokemongo-raku.com/post97312",
   "https://pokemongo-raku.com/post97309",
   "https://pokemongo-raku.com/post48572",
-  "https://pokemongo-raku.com/post82899"
+  "https://pokemongo-raku.com/post82899",
+  "https://pokemongo-raku.com/post168889",
+  "https://pokemongo-raku.com/post168879",
+  "https://pokemongo-raku.com/post6142",
+  "https://pokemongo-raku.com/post62306",
+  "https://pokemongo-raku.com/post94028"
  ],
  "initialized": true,
  "zh": {
